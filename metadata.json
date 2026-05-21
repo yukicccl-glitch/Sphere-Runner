@@ -1,0 +1,6 @@
+{
+  "name": "星球跑酷 (Pixel Sphere Runner)",
+  "description": "A retro pixel-style mini game where you control one of three characters running on a rotating sphere, dodging obstacles with delayed followers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
